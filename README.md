@@ -11,7 +11,7 @@ Team Members
 3. N. R. V. Pavan Kumar
 4. M. Bala Aditya
 5. P. Yasodha Ramireddy Reddy
-6. Jaya Vardhan Reddy
+6. p.Jaya Vardhan Reddy
 7. Sk harshad 
 
 ---
